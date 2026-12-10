@@ -1,0 +1,5 @@
+# EchoGard release key (Ed25519 public key, base64). The private half lives
+# only on the owner's computer (~/.echogard/release.key); scripts/package-hub.sh
+# signs each release with it. Agents built from this tree accept only releases
+# signed by this key.
+I6kTf8VCjBSRz/3H6doGBytY0xUASfS5JGVBP/pfXwQ=
